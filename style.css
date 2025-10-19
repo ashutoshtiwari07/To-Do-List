@@ -1,0 +1,158 @@
+ 
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e6f7ff, #ffffff);
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+ 
+.container {
+  text-align: center;
+}
+
+.todo-container {
+  background: #ffffff;
+  border: 1px solid #d6eaf8;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 500px;
+  padding: 30px;
+  transition: 0.3s ease;
+  margin: 0 auto;
+}
+
+.todo-container:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+ 
+h1 {
+  text-align: center;
+  color: #00aaff;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 6px rgba(0, 170, 255, 0.4);
+  font-size: 2rem;
+}
+
+ 
+.input-area {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #a9e1ff;
+  border-radius: 10px;
+  background: #f9f9f9;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-area input:focus {
+  border-color: #00aaff;
+  background: #ffffff;
+  box-shadow: 0 0 8px rgba(0, 170, 255, 0.3);
+}
+
+.input-area button {
+  background: #00aaff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.input-area button:hover {
+  background: #3bc4ff;
+  box-shadow: 0 0 10px rgba(0, 170, 255, 0.4);
+}
+ 
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f2fbff;
+  border: 1px solid #ccefff;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #e6f7ff;
+  transform: translateY(-2px);
+}
+
+li span {
+  flex: 1;
+  margin-left: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+ 
+button.delete-btn {
+  background: #ff4c4c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.delete-btn:hover {
+  background: #ff6666;
+}
+
+button.done-btn {
+  background: #48e177;
+  color: black;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+  transition: 0.3s;
+}
+
+button.done-btn:hover {
+  background: #7af0a0;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #555;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
